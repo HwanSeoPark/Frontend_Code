@@ -1,0 +1,16 @@
+{
+  "name": "nodejsnpmclassdemo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dayjs": "^1.11.13",
+    "figlet": "^1.8.2"
+  }
+}
